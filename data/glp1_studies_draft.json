@@ -4,7 +4,8 @@
     "rubric_version": "0.1",
     "note": "LLM-drafted ratings with drug names visible (not masked). Human review required before use in claim_matrix.json.",
     "last_synced": "2026-11-24",
-    "dedup_note": "No duplicate publications (PMID/DOI/title checked). same_trial_as = separate papers from one trial. includes/included_in = synthesis pooled that study; 'confirmed' only if seen in the synthesis's inclusion list, else 'likely' (scope, reference order or counts). Records linked either way share participants: count one per outcome when scoring."
+    "dedup_note": "No duplicate publications (PMID/DOI/title checked). same_trial_as = separate papers from one trial. includes/included_in = synthesis pooled that study; 'confirmed' only if seen in the synthesis's inclusion list, else 'likely' (scope, reference order or counts). Records linked either way share participants: count one per outcome when scoring.",
+    "last_added": "2026-12-11"
   },
   "studies": [
     {
@@ -6637,6 +6638,599 @@
           "basis": "likely"
         }
       ]
+    },
+    {
+      "pmid": "43106401",
+      "doi": "10.1007/s40256-026-00837-1",
+      "title": "Atrial Fibrillation in Patients Treated with Tirzepatide: A Systematic Review and Meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106401/",
+      "first_author": "Marino G",
+      "journal": "Am J Cardiovasc Drugs",
+      "year": 2026,
+      "verified": true,
+      "trial_name": null,
+      "group": "independent_realworld",
+      "molecule": "tirzepatide",
+      "route": "injection",
+      "brands": [
+        "Mounjaro",
+        "Zepbound"
+      ],
+      "design": "meta_analysis",
+      "comparator": "placebo or active (mostly dulaglutide)",
+      "indication_population": "Adults with type 2 diabetes or obesity",
+      "primary_outcome": "Treatment-emergent atrial fibrillation adverse events",
+      "key_result": "21 RCTs, 30,252 participants, 148 AF events. Overall RR 1.14 (95% CI 0.83-1.58). Versus placebo RR 1.58 (0.59-4.23). SURPASS-CVOT 85% of weight.",
+      "safety_notes": "CI does not exclude a clinically relevant AF increase; AF captured only as adverse event.",
+      "dimensions": [
+        "cardiovascular"
+      ],
+      "funder": "Not stated in PubMed record (not read)",
+      "funder_role": "unknown (not read)",
+      "author_coi": "No conflicts (per PubMed COI statement)",
+      "notes": "Sources: PubMed record only. Europe PMC had no full text (not open access); journal page not opened. Mixed placebo/active comparators recorded as usual_care.",
+      "score_inputs": {
+        "design": "meta_analysis",
+        "funder_type": "unknown",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "none",
+        "peer_reviewed": true,
+        "preregistered": true,
+        "n": 30252,
+        "duration_weeks": null,
+        "comparator_type": "usual_care",
+        "evidence_base": "rcts",
+        "rob2": null,
+        "imprecise": true
+      },
+      "id": "st_101",
+      "n": 30252,
+      "duration_weeks": null,
+      "source_bias_score": 0.8,
+      "quality_score": 0.7,
+      "source_bias_rationale": "funding not read, author conflicts none: 0.8.",
+      "quality_rationale": "synthesis of RCTs, n >= 10,000: 0.8; imprecise (few events, small exposed group or wide intervals): -0.1.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-11",
+        "by": "weekly search",
+        "unverified": [
+          "funder_type",
+          "funder_control"
+        ]
+      }
+    },
+    {
+      "pmid": "43101591",
+      "doi": "10.31083/RCM54203",
+      "title": "Atrial Fibrillation in Patients Treated With Semaglutide: A Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101591/",
+      "first_author": "Marino G",
+      "journal": "Rev Cardiovasc Med",
+      "year": 2026,
+      "verified": true,
+      "group": "independent_realworld",
+      "molecule": "semaglutide",
+      "route": "multiple",
+      "brands": [
+        "Ozempic",
+        "Wegovy",
+        "Rybelsus"
+      ],
+      "design": "meta_analysis",
+      "comparator": "placebo",
+      "indication_population": "Adults with type 2 diabetes or overweight/obesity (incl. HFpEF, CKD subsets)",
+      "primary_outcome": "Incident atrial fibrillation",
+      "key_result": "15 RCTs, 34,822 patients, 506 new-onset AF. OR 0.86 (95% CI 0.72-1.03). Without FLOW OR 0.81 (0.67-0.98).",
+      "safety_notes": "",
+      "dimensions": [
+        "cardiovascular"
+      ],
+      "funder": "None (full text: \"This research received no external funding\")",
+      "funder_role": "none",
+      "author_coi": "No conflicts of interest (Europe PMC full text)",
+      "notes": "Sources: PubMed record and Europe PMC full text (PMC13810379). Subgroup finding is exploratory.",
+      "score_inputs": {
+        "design": "meta_analysis",
+        "funder_type": "not_stated",
+        "funder_control": "none",
+        "employee_coauthors": false,
+        "author_coi": "none",
+        "peer_reviewed": true,
+        "preregistered": true,
+        "n": 34822,
+        "duration_weeks": null,
+        "comparator_type": "placebo",
+        "evidence_base": "rcts",
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_102",
+      "n": 34822,
+      "duration_weeks": null,
+      "source_bias_score": 0.8,
+      "quality_score": 0.8,
+      "source_bias_rationale": "funding not stated, author conflicts none: 0.8.",
+      "quality_rationale": "synthesis of RCTs, n >= 10,000: 0.8.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-11",
+        "by": "weekly search",
+        "unverified": []
+      }
+    },
+    {
+      "pmid": "43163599",
+      "doi": "10.2337/doc26-0074",
+      "title": "Tirzepatide Versus Semaglutide in Heart Failure With Preserved Ejection Fraction and Type 2 Diabetes: A Target Trial Emulation Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163599/",
+      "first_author": "Ostrominski JW",
+      "journal": "Diabetes Obes Cardiometab CARE",
+      "year": 2026,
+      "verified": true,
+      "group": "independent_realworld",
+      "molecule": "tirzepatide",
+      "route": "injection",
+      "brands": [
+        "Mounjaro"
+      ],
+      "design": "target_trial_emulation",
+      "comparator": "active: semaglutide",
+      "indication_population": "Adults with HFpEF and type 2 diabetes (US claims)",
+      "primary_outcome": "HF hospitalization and all-cause mortality",
+      "key_result": "37,183 patients (tirzepatide 11,780; semaglutide 25,387). HF hospitalization HR 0.80 (95% CI 0.66-0.96). All-cause mortality HR 0.99 (0.81-1.21). Median follow-up 5.1 months.",
+      "safety_notes": "",
+      "dimensions": [
+        "cardiovascular"
+      ],
+      "funder": "NHLBI, NIAMS, NIDDK (NIH grants per PubMed; full text not read)",
+      "funder_role": "unknown (not read)",
+      "author_coi": "Some authors report Novo Nordisk ties (site co-investigator grants, endpoint adjudication, DMC for SOUL and FLOW)",
+      "notes": "Sources: PubMed record only (not open access, journal page not opened). Borderline: short median follow-up (5.1 months).",
+      "score_inputs": {
+        "design": "target_trial_emulation",
+        "funder_type": "independent",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "manufacturer_ties",
+        "peer_reviewed": true,
+        "preregistered": null,
+        "n": 37183,
+        "duration_weeks": 22,
+        "comparator_type": "active",
+        "evidence_base": null,
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_103",
+      "n": 37183,
+      "duration_weeks": 22,
+      "source_bias_score": 0.8,
+      "quality_score": 0.55,
+      "source_bias_rationale": "independent funding, author conflicts manufacturer_ties: 0.8.",
+      "quality_rationale": "target-trial emulation: 0.55.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-11",
+        "by": "weekly search",
+        "unverified": [
+          "funder_control"
+        ]
+      }
+    },
+    {
+      "pmid": "43126253",
+      "doi": "10.1016/j.diabres.2026.113699",
+      "title": "Tirzepatide versus GLP-1 receptor agonists and risk of major adverse kidney and cardiovascular events, and mortality in patients with type 2 diabetes and chronic kidney disease: a target trial emulation cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126253/",
+      "first_author": "Huang TS",
+      "journal": "Diabetes Res Clin Pract",
+      "year": 2026,
+      "verified": true,
+      "group": "independent_realworld",
+      "molecule": "tirzepatide",
+      "route": "injection",
+      "brands": [
+        "Mounjaro"
+      ],
+      "design": "target_trial_emulation",
+      "comparator": "active: GLP-1 receptor agonists (pooled)",
+      "indication_population": "Adults with type 2 diabetes and CKD (TriNetX)",
+      "primary_outcome": "Major adverse kidney events (MAKE)",
+      "key_result": "9,847 per group. MAKE HR 0.76 (0.69-0.83). All-cause mortality HR 0.69 (0.62-0.77). MACE plus death HR 0.88 (0.82-0.94).",
+      "safety_notes": "",
+      "dimensions": [
+        "cardiovascular"
+      ],
+      "funder": "Not stated in PubMed record (not read)",
+      "funder_role": "unknown (not read)",
+      "author_coi": "No competing interests (per PubMed COI statement)",
+      "notes": "Sources: PubMed record only (no open full text found). Borderline: primary outcome is kidney (MAKE); MACE is secondary and reported only as composite with death. Comparator pools mixed GLP-1 RAs, recorded as usual_care.",
+      "score_inputs": {
+        "design": "target_trial_emulation",
+        "funder_type": "unknown",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "none",
+        "peer_reviewed": true,
+        "preregistered": null,
+        "n": 19694,
+        "duration_weeks": null,
+        "comparator_type": "usual_care",
+        "evidence_base": null,
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_104",
+      "n": 19694,
+      "duration_weeks": null,
+      "source_bias_score": 0.8,
+      "quality_score": 0.55,
+      "source_bias_rationale": "funding not read, author conflicts none: 0.8.",
+      "quality_rationale": "target-trial emulation: 0.55.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-11",
+        "by": "weekly search",
+        "unverified": [
+          "funder_type",
+          "funder_control"
+        ]
+      }
+    },
+    {
+      "pmid": "43101590",
+      "doi": "10.31083/RCM54661",
+      "title": "Comparative Effectiveness of Tirzepatide Versus Oral Semaglutide in Patients With Diabetes and Heart Failure With Preserved Ejection Fraction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101590/",
+      "first_author": "Mortada I",
+      "journal": "Rev Cardiovasc Med",
+      "year": 2026,
+      "verified": true,
+      "group": "independent_realworld",
+      "molecule": "tirzepatide",
+      "route": "injection",
+      "brands": [
+        "Mounjaro"
+      ],
+      "design": "observational_cohort",
+      "comparator": "active: oral semaglutide",
+      "indication_population": "Adults with type 2 diabetes and HFpEF (TriNetX)",
+      "primary_outcome": "All-cause mortality at 12 months",
+      "key_result": "2,431 per group. Mortality HR 0.96 (0.71-1.29). HF exacerbation HR 1.06 (0.90-1.24). Acute MI HR 0.89 (0.72-1.11).",
+      "safety_notes": "",
+      "dimensions": [
+        "cardiovascular"
+      ],
+      "funder": "NCATS NIH HHS (UL1 TR001439, per Europe PMC grants list)",
+      "funder_role": "unknown (not read)",
+      "author_coi": "No conflicts of interest (Europe PMC full text)",
+      "notes": "Sources: PubMed record, Europe PMC full text (PMC13810377; COI section read, no funding or funder-role statement found). Authors state results do not establish equivalence.",
+      "score_inputs": {
+        "design": "observational_cohort",
+        "funder_type": "independent",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "none",
+        "peer_reviewed": true,
+        "preregistered": null,
+        "n": 4862,
+        "duration_weeks": 52,
+        "comparator_type": "active",
+        "evidence_base": null,
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_105",
+      "n": 4862,
+      "duration_weeks": 52,
+      "source_bias_score": 0.85,
+      "quality_score": 0.5,
+      "source_bias_rationale": "independent funding, author conflicts none: 0.85.",
+      "quality_rationale": "observational cohort: 0.4; active comparator (less confounding by indication): +0.1.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-11",
+        "by": "weekly search",
+        "unverified": [
+          "funder_control"
+        ]
+      }
+    },
+    {
+      "pmid": "43168141",
+      "doi": "10.1111/dom.71604",
+      "title": "Annual Total eGFR Slope and Cardiovascular and Kidney Outcomes of Semaglutide in Adults With and Without Type 2 Diabetes: A Systematic Review and Meta-Analysis of Randomised Controlled Trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168141/",
+      "first_author": "Zhang P",
+      "journal": "Diabetes Obes Metab",
+      "year": 2026,
+      "verified": true,
+      "group": "independent_realworld",
+      "molecule": "semaglutide",
+      "route": "injection",
+      "brands": [
+        "Ozempic",
+        "Wegovy"
+      ],
+      "design": "meta_analysis",
+      "comparator": "placebo",
+      "indication_population": "Adults with T2D at high CV risk or CKD, and adults with overweight/obesity without diabetes",
+      "primary_outcome": "MACE-3 and kidney composite; annual eGFR slope",
+      "key_result": "5 RCTs, 37,267 participants. MACE-3 HR 0.82 (0.77-0.87). Kidney composite HR 0.82 (0.64-1.07). Serious AEs RR 0.92 (0.87-0.98), very low certainty; discontinuation more frequent.",
+      "safety_notes": "Discontinuation more frequent with semaglutide.",
+      "dimensions": [
+        "cardiovascular",
+        "serious_ae_risk"
+      ],
+      "funder": "Not stated in PubMed record (not read)",
+      "funder_role": "unknown (not read)",
+      "author_coi": "Not stated (not read)",
+      "notes": "Sources: PubMed record only (no open full text found). PROSPERO CRD420261496524.",
+      "score_inputs": {
+        "design": "meta_analysis",
+        "funder_type": "unknown",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "unknown",
+        "peer_reviewed": true,
+        "preregistered": true,
+        "n": 37267,
+        "duration_weeks": null,
+        "comparator_type": "placebo",
+        "evidence_base": "rcts",
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_106",
+      "n": 37267,
+      "duration_weeks": null,
+      "source_bias_score": 0.6,
+      "quality_score": 0.8,
+      "source_bias_rationale": "funding not read, author conflicts unknown: 0.6.",
+      "quality_rationale": "synthesis of RCTs, n >= 10,000: 0.8.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-11",
+        "by": "weekly search",
+        "unverified": [
+          "funder_type",
+          "funder_control",
+          "author_coi"
+        ]
+      }
+    },
+    {
+      "pmid": "43127806",
+      "doi": "10.1111/dom.71594",
+      "title": "GLP-1 Receptor Agonist Initiation and Fragility Fracture Risk: A Risk-Set Matched and Overlap-Weighted Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127806/",
+      "first_author": "Wiener JM",
+      "journal": "Diabetes Obes Metab",
+      "year": 2026,
+      "verified": true,
+      "group": "independent_realworld",
+      "molecule": "multiple",
+      "route": "multiple",
+      "brands": [],
+      "design": "observational_cohort",
+      "comparator": "matched non-initiators; DPP-4 inhibitor in sensitivity analysis",
+      "indication_population": "Adults 50-90 years initiating GLP-1 RA (TriNetX)",
+      "primary_outcome": "First fragility fracture within 2 years",
+      "key_result": "298,441 matched pairs. HR 0.80 (0.77-0.84). Tirzepatide HR 0.64. Four-fill landmark HR 0.91 (0.81-1.02, not significant).",
+      "safety_notes": "Lower fracture hazard overall; attenuated in landmark analysis.",
+      "dimensions": [
+        "serious_ae_risk"
+      ],
+      "funder": "NCATS and NIAMS NIH grants (per PubMed; full text not read)",
+      "funder_role": "unknown (not read)",
+      "author_coi": "Not stated (not read)",
+      "notes": "Sources: PubMed record and Europe PMC grants list only. Borderline scope: class-wide (tirzepatide, semaglutide, liraglutide, dulaglutide); only the tirzepatide HR is in the abstract. Other molecules in this study: semaglutide, liraglutide, dulaglutide.",
+      "score_inputs": {
+        "design": "observational_cohort",
+        "funder_type": "independent",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "unknown",
+        "peer_reviewed": true,
+        "preregistered": null,
+        "n": 596882,
+        "duration_weeks": 104,
+        "comparator_type": "usual_care",
+        "evidence_base": null,
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_107",
+      "n": 596882,
+      "duration_weeks": 104,
+      "source_bias_score": 0.8,
+      "quality_score": 0.4,
+      "source_bias_rationale": "independent funding, author conflicts unknown: 0.8.",
+      "quality_rationale": "observational cohort: 0.4.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-11",
+        "by": "weekly search",
+        "unverified": [
+          "funder_control",
+          "author_coi"
+        ]
+      }
+    },
+    {
+      "pmid": "43168131",
+      "doi": "10.1111/dom.71618",
+      "title": "Tirzepatide Treatment Persistence, Weight Change and Cardiometabolic Risk Factor Changes Among Adults With Obesity or Overweight in the United States: Results From a 12-Month Real-World Claims Database Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168131/",
+      "first_author": "Gibble TH",
+      "journal": "Diabetes Obes Metab",
+      "year": 2026,
+      "verified": true,
+      "group": "independent_realworld",
+      "molecule": "tirzepatide",
+      "route": "injection",
+      "brands": [
+        "Mounjaro",
+        "Zepbound"
+      ],
+      "design": "observational_cohort",
+      "comparator": "none",
+      "indication_population": "US adults with obesity or overweight (claims and EHR)",
+      "primary_outcome": "Persistence; change in weight and cardiometabolic risk factors",
+      "key_result": "21,167 initiators; 51.3% persistent at 45-day gap. Mean weight change -18.8% (-19.6, -18.0) GLP-1 RA-naive (n=437); -12.9% (-14.1, -11.7) GLP-1 RA-experienced (n=179).",
+      "safety_notes": "",
+      "dimensions": [
+        "weight_loss"
+      ],
+      "funder": "Eli Lilly and Company (per PubMed grants; full text not read)",
+      "funder_role": "unknown (not read)",
+      "author_coi": "Not stated (not read)",
+      "notes": "Sources: PubMed record and Europe PMC grants list only. Borderline: single-arm descriptive study; weight analysis restricted to persistent users with measurements (n=616). Manufacturer-funded observational study, placed in independent_realworld per group rules.",
+      "score_inputs": {
+        "design": "observational_cohort",
+        "funder_type": "manufacturer",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "unknown",
+        "peer_reviewed": true,
+        "preregistered": null,
+        "n": 21167,
+        "duration_weeks": 52,
+        "comparator_type": "none",
+        "evidence_base": null,
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_108",
+      "n": 21167,
+      "duration_weeks": 52,
+      "source_bias_score": 0.4,
+      "quality_score": 0.4,
+      "source_bias_rationale": "manufacturer-funded: 0.40.",
+      "quality_rationale": "observational cohort: 0.4.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-11",
+        "by": "weekly search",
+        "unverified": [
+          "funder_control",
+          "author_coi"
+        ]
+      }
     }
   ]
 }
