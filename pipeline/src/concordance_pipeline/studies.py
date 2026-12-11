@@ -7,6 +7,7 @@ Review happens in the Evidence Review artifact; its edits come back as a JSON li
     uv run python -m concordance_pipeline.studies build <dir with per-group JSON files>
     uv run python -m concordance_pipeline.studies sync <reviewed export .json, or a folder of <id>.json>
     uv run python -m concordance_pipeline.studies audit   # list records that share a trial's participants
+    uv run python -m concordance_pipeline.studies add <batch.json>  # score new studies, append as pending
 """
 
 import csv
@@ -143,6 +144,91 @@ def write(meta: dict, studies: list[dict]) -> None:
             })
 
 
+# Fields the weekly agent must fill for each new study (scores come from score.py, not the agent).
+REQUIRED_NEW = [
+    "title", "url", "first_author", "journal", "year", "group", "molecule", "route", "design", "comparator",
+    "indication_population", "primary_outcome", "key_result", "dimensions", "funder", "funder_role", "author_coi",
+    "score_inputs",
+]
+DIMENSIONS = {"weight_loss", "gi_tolerability", "serious_ae_risk", "cardiovascular"}
+
+
+def add(batch: dict, today: date | None = None) -> list[str]:
+    """Append newly found studies as pending, scored by the rules. Logs every triage decision.
+
+    `batch` = {"added": [study records with score_inputs], "skipped": [{"pmid", "title", "reason"}]}.
+    Scores and rationales are computed here; any the agent supplied are overwritten. A record that fails
+    validation is not added and is reported, so one bad record does not block the rest.
+    """
+    from . import discover, score  # local import: discover imports this module
+
+    today = today or date.today()
+    draft = json.loads(DRAFT.read_text())
+    studies = draft["studies"]
+    known = {_key(s) for s in studies}
+    log_doc = discover.load_log()
+    next_n = max(int(s["id"].split("_")[1]) for s in studies) + 1
+    log, new_ids = [], []
+    for r in batch.get("added", []):
+        label = r.get("trial_name") or r.get("title") or r.get("pmid")
+        missing = [k for k in REQUIRED_NEW if r.get(k) in (None, "", [])] + ([] if r.get("pmid") or r.get("doi") else ["pmid or doi"])
+        bad = [] if r.get("group") in GROUPS else [f"group {r.get('group')!r}"]
+        bad += [f"dimension {d!r}" for d in r.get("dimensions") or [] if d not in DIMENSIONS]
+        if missing or bad:
+            log.append(f"NOT ADDED {label}: missing {missing}" + (f", invalid {bad}" if bad else ""))
+            continue
+        if _key(r) in known:
+            log.append(f"NOT ADDED {label}: already in the list")
+            continue
+        try:
+            scored = score.score(r["score_inputs"])
+        except ValueError as e:
+            log.append(f"NOT ADDED {label}: score_inputs invalid ({e})")
+            continue
+        rec = {k: v for k, v in r.items() if k not in ("source_bias_score", "quality_score", "rater", "review", "id")}
+        rec.update(
+            id=f"st_{next_n:03d}", n=r["score_inputs"].get("n"), duration_weeks=r["score_inputs"].get("duration_weeks"),
+            source_bias_score=scored["source_bias_score"], quality_score=scored["quality_score"],
+            source_bias_rationale=scored["source_bias_rationale"], quality_rationale=scored["quality_rationale"],
+            scorer_version=scored["scorer_version"], rater="rules",
+            rob2={**(r["score_inputs"].get("rob2") or {d: "na" for d in score.ROB_DOMAINS}),
+                  "overall": _rob_overall(r["score_inputs"].get("rob2"))},
+            review={"status": "pending", "notes": None, "reviewer": None},
+            found={"date": today.isoformat(), "by": "weekly search", "unverified": scored["unverified"]},
+        )
+        next_n += 1
+        studies.append(rec)
+        known.add(_key(rec))
+        new_ids.append(rec["id"])
+        if rec.get("pmid"):
+            log_doc["seen"][str(rec["pmid"])] = {"date": today.isoformat(), "decision": "added", "id": rec["id"]}
+        log.append(f"added {rec['id']} {label}: bias {rec['source_bias_score']}, quality {rec['quality_score']}"
+                   + (f" (unverified: {', '.join(scored['unverified'])})" if scored["unverified"] else ""))
+    for sk in batch.get("skipped", []):
+        if sk.get("pmid"):
+            log_doc["seen"][str(sk["pmid"])] = {"date": today.isoformat(), "decision": "skipped", "reason": sk.get("reason")}
+    if batch.get("skipped"):
+        log.append(f"skipped {len(batch['skipped'])} out-of-scope candidates (logged in data/discovery_log.json)")
+    by_id = {s["id"]: s for s in studies}
+    for a, b, reason in audit(studies):
+        if a in new_ids or b in new_ids:
+            for x, y in ((a, b), (b, a)):
+                if y not in (by_id[x].get("same_trial_as") or []):
+                    by_id[x].setdefault("same_trial_as", []).append(y)
+            log.append(f"shared participants: {a} / {b} ({reason}); count once per outcome")
+    draft["meta"]["last_added"] = today.isoformat()
+    write(draft["meta"], studies)
+    discover.LOG.write_text(json.dumps(log_doc, indent=2, ensure_ascii=False) + "\n")
+    return log
+
+
+def _rob_overall(rob: dict | None) -> str:
+    if not rob:
+        return "na"
+    vals = set(rob.values())
+    return "high" if "high" in vals else "some" if "some" in vals else "low"
+
+
 def link_syntheses(studies: list[dict], mapping: list[dict]) -> list[str]:
     """Record which primary studies each synthesis (meta-analysis, HTA, regulatory review) pooled.
 
@@ -190,6 +276,9 @@ if __name__ == "__main__":
         print("\n".join(f"{a} / {b}: {r}" for a, b, r in pairs) or "no shared-trial records")
         sys.exit(0)
     arg = Path(sys.argv[2])
-    lines = build(arg) if cmd == "build" else sync(load_export(arg))
+    if cmd == "add":
+        lines = add(json.loads(arg.read_text()))
+    else:
+        lines = build(arg) if cmd == "build" else sync(load_export(arg))
     print("\n".join(lines) or "no changes")
     print(f"{len(json.loads(DRAFT.read_text())['studies'])} studies in {DRAFT.relative_to(DATA.parent)}")
