@@ -77,6 +77,9 @@ def parse_pubmed(xml: bytes) -> list[dict]:
             "year": int(year) if year.isdigit() else None,
             "publication_types": [p.text for p in a.iter("PublicationType")],
             "abstract": "\n".join(" ".join(t.itertext()).strip() for t in a.iter("AbstractText")),
+            # Funding and conflicts as PubMed lists them. Often missing for brand-new records; empty means not listed.
+            "grants": sorted({g.findtext("Agency") for g in a.iter("Grant") if g.findtext("Agency")}),
+            "coi_statement": " ".join((art.findtext(".//CoiStatement") or "").split()),
             "url": f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/",
         })
     return out

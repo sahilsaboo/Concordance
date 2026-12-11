@@ -226,7 +226,7 @@ def _rob_overall(rob: dict | None) -> str:
     if not rob:
         return "na"
     vals = set(rob.values())
-    return "high" if "high" in vals else "some" if "some" in vals else "low"
+    return "high" if "high" in vals else "some" if vals & {"some", "unknown"} else "low"
 
 
 def link_syntheses(studies: list[dict], mapping: list[dict]) -> list[str]:

@@ -26,7 +26,9 @@ INPUT_ENUMS = {
     },
     # manufacturer: a GLP-1 maker paid for it. manufacturer_and_public: co-funded with a public body.
     # independent: public, academic or non-profit money. data_company: an EHR or claims vendor.
-    "funder_type": {"manufacturer", "manufacturer_and_public", "independent", "data_company", "regulator_or_hta", "not_stated"},
+    # not_stated: the paper was read and names no funder. unknown: the funding section was not read.
+    "funder_type": {"manufacturer", "manufacturer_and_public", "independent", "data_company", "regulator_or_hta",
+                    "not_stated", "unknown"},
     # full: funder designed, ran and analyzed it. shared: academic steering committee with full data access
     # or independent analysis. none: funder had no role (or there is no outside funder).
     "funder_control": {"full", "shared", "none", "unknown"},
@@ -52,7 +54,8 @@ def validate(inp: dict) -> list[str]:
             errs.append(f"{k} must be true, false or null")
     if inp.get("design") in RANDOMIZED:
         rob = inp.get("rob2") or {}
-        errs += [f"rob2.{d} must be low, some or high" for d in ROB_DOMAINS if rob.get(d) not in ("low", "some", "high")]
+        errs += [f"rob2.{d} must be low, some, high or unknown" for d in ROB_DOMAINS
+                 if rob.get(d) not in ("low", "some", "high", "unknown")]
     return errs
 
 
@@ -89,9 +92,9 @@ def score_bias(inp: dict) -> tuple[float, list[str]]:
     elif ft == "independent":
         s = {"none": 0.85, "unrelated": 0.85, "manufacturer_ties": 0.8, "unknown": 0.8}[coi]
         why.append(f"independent funding, author conflicts {coi}: {s}")
-    else:  # not_stated
+    else:  # not_stated, or unknown (not read): scored the same, but unknown is flagged for the reviewer
         s = {"none": 0.8, "unrelated": 0.8, "manufacturer_ties": 0.7, "unknown": 0.6}[coi]
-        why.append(f"funding not stated, author conflicts {coi}: {s}")
+        why.append(f"funding {'not read' if ft == 'unknown' else 'not stated'}, author conflicts {coi}: {s}")
     if inp.get("peer_reviewed") is False and ft != "regulator_or_hta":
         s = min(s, 0.2)
         why.append("not peer-reviewed: capped at 0.2")
@@ -116,7 +119,8 @@ def score_quality(inp: dict) -> tuple[float, list[str]]:
             s -= 0.15
             why.append("open-label: -0.15")
         counted = [d for d in ROB_DOMAINS if not (d == "deviations" and design == "rct_open_label")]
-        some = sum(rob.get(d) == "some" for d in counted)
+        # An unassessed domain counts as "some concerns" (as GRADE treats unclear risk) and is flagged.
+        some = sum(rob.get(d) in ("some", "unknown") for d in counted)
         high = sum(rob.get(d) == "high" for d in counted)
         if some > 1:
             s -= 0.1 * (some - 1)
@@ -174,7 +178,8 @@ def score(inp: dict) -> dict:
         raise ValueError("; ".join(errs))
     bias, bias_why = score_bias(inp)
     qual, qual_why = score_quality(inp)
-    unknowns = [k for k in ("funder_control", "author_coi") if inp[k] == "unknown"]
+    unknowns = [k for k in ("funder_type", "funder_control", "author_coi") if inp[k] == "unknown"]
+    unknowns += [f"rob2.{d}" for d, v in (inp.get("rob2") or {}).items() if v == "unknown"]
     return {
         "source_bias_score": bias,
         "quality_score": qual,

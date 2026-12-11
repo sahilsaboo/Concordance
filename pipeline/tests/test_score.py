@@ -82,3 +82,13 @@ def test_calibration_against_reviewed_studies_stays_close():
     rep = score.calibrate(json.loads((DATA / "glp1_studies_draft.json").read_text())["studies"])
     assert rep["bias"]["within_0.05"] >= 0.95
     assert rep["quality"]["within_0.10"] >= 0.95
+
+
+def test_unread_funding_and_unassessed_rob_are_flagged_not_guessed():
+    out = score.score(inp(funder_type="unknown", funder_control="unknown", author_coi="unknown"))
+    assert out["source_bias_score"] == 0.6 and "not read" in out["source_bias_rationale"]
+    assert out["unverified"] == ["funder_type", "funder_control", "author_coi"]
+    rob = {**RCT["rob2"], "missing_data": "unknown", "measurement": "unknown"}
+    out = score.score(inp(rob2=rob))
+    assert out["quality_score"] == 0.75  # two unclear domains count as some concerns
+    assert "rob2.missing_data" in out["unverified"]

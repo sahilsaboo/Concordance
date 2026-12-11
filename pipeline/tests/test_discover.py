@@ -10,14 +10,17 @@ XML = b"""<PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>123</PMID><Art
 <Abstract><AbstractText Label="METHODS">We randomised 900 adults.</AbstractText><AbstractText>Weight fell.</AbstractText></Abstract>
 <AuthorList><Author><LastName>Smith</LastName><Initials>J</Initials></Author></AuthorList>
 <ELocationID EIdType="doi">10.1/abc</ELocationID>
+<GrantList><Grant><Agency>NIDDK NIH HHS</Agency></Grant><Grant><Agency>NIDDK NIH HHS</Agency></Grant></GrantList>
 <PublicationTypeList><PublicationType>Randomized Controlled Trial</PublicationType></PublicationTypeList>
-</Article></MedlineCitation></PubmedArticle></PubmedArticleSet>"""
+</Article><CoiStatement>J.S. reports fees
+ from Lilly.</CoiStatement></MedlineCitation></PubmedArticle></PubmedArticleSet>"""
 
 
 def test_parse_pubmed():
     [r] = discover.parse_pubmed(XML)
     assert r["pmid"] == "123" and r["doi"] == "10.1/abc" and r["year"] == 2026
     assert r["title"] == "Tirzepatide versus placebo." and r["first_author"] == "Smith J"
+    assert r["grants"] == ["NIDDK NIH HHS"] and r["coi_statement"] == "J.S. reports fees from Lilly."
     assert "randomised 900" in r["abstract"] and r["publication_types"] == ["Randomized Controlled Trial"]
 
 
