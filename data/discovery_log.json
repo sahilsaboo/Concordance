@@ -1,0 +1,265 @@
+{
+  "last_search": "2026-12-11",
+  "seen": {
+    "43106401": {
+      "date": "2026-12-11",
+      "decision": "added",
+      "id": "st_101"
+    },
+    "43101591": {
+      "date": "2026-12-11",
+      "decision": "added",
+      "id": "st_102"
+    },
+    "43163599": {
+      "date": "2026-12-11",
+      "decision": "added",
+      "id": "st_103"
+    },
+    "43126253": {
+      "date": "2026-12-11",
+      "decision": "added",
+      "id": "st_104"
+    },
+    "43101590": {
+      "date": "2026-12-11",
+      "decision": "added",
+      "id": "st_105"
+    },
+    "43168141": {
+      "date": "2026-12-11",
+      "decision": "added",
+      "id": "st_106"
+    },
+    "43127806": {
+      "date": "2026-12-11",
+      "decision": "added",
+      "id": "st_107"
+    },
+    "43168131": {
+      "date": "2026-12-11",
+      "decision": "added",
+      "id": "st_108"
+    },
+    "43169546": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "narrative review"
+    },
+    "43169382": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "review (menopausal hormone therapy); outside dimensions"
+    },
+    "43168652": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "small single-site switch evaluation; not main dimensions"
+    },
+    "43168165": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "meal-replacement response study; small"
+    },
+    "43167737": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "budget impact model"
+    },
+    "43165701": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "narrative review (COPD)"
+    },
+    "43164148": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "special population (HIV)"
+    },
+    "43162360": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "alcohol use in HIV; outside dimensions"
+    },
+    "43161142": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "burden estimate, no option results"
+    },
+    "43157808": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "review"
+    },
+    "43155366": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "special population (Ramadan)"
+    },
+    "43152822": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "eating behavior; outside dimensions"
+    },
+    "43151106": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "bibliometric analysis"
+    },
+    "43150772": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "post hoc within-semaglutide analysis of weight-loss category vs events; no comparison (borderline)"
+    },
+    "43149456": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "body composition outcome; outside dimensions"
+    },
+    "43147800": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "mechanism paper"
+    },
+    "43145603": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "single-clinic service evaluation"
+    },
+    "43145341": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "inflammation index; outside dimensions"
+    },
+    "43143442": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "nutritional deficiencies; outside dimensions"
+    },
+    "43142447": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "nephrolithiasis, single-organ finding; not a main dimension"
+    },
+    "43142442": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "pharmacology review"
+    },
+    "43142389": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "surgical/trauma population"
+    },
+    "43141171": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "review (psychiatry)"
+    },
+    "43140741": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "pooled oral GLP-1 RA meta-analysis; no separate result for an option drug in abstract (borderline)"
+    },
+    "43140731": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "narrative review"
+    },
+    "43140309": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "pooled GLP-1-based HF meta-analysis; HF population, no option-specific results in abstract"
+    },
+    "43139089": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "scoping review"
+    },
+    "43138266": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "claudication meta-analysis; outside dimensions"
+    },
+    "43136002": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "pooled incretin HFmrEF/HFpEF meta-analysis; only 2 datasets, not reported per option"
+    },
+    "43135622": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "eustachian tube, single-organ finding"
+    },
+    "43133103": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "narrative review"
+    },
+    "43132342": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "body composition; outside dimensions"
+    },
+    "43132340": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "mental health meta-analysis; outside dimensions"
+    },
+    "43130621": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "postprandial glycemia in type 1 diabetes; outside dimensions"
+    },
+    "43123288": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "clinician survey"
+    },
+    "43122405": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "body composition; outside dimensions"
+    },
+    "43119116": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "reproductive disorders signal; not a serious harm"
+    },
+    "43116574": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "review (cancer prevention)"
+    },
+    "43114083": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "MASH comparison; outside dimensions"
+    },
+    "43109069": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "HbA1c-only outcome"
+    },
+    "43106976": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "review"
+    },
+    "43105617": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "review"
+    },
+    "43103122": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "depressive symptoms; outside dimensions"
+    },
+    "43102751": {
+      "date": "2026-12-11",
+      "decision": "skipped",
+      "reason": "review (alcohol use disorder)"
+    }
+  }
+}
