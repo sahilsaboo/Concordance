@@ -4,7 +4,8 @@
     "rubric_version": "0.1",
     "note": "LLM-drafted ratings with drug names visible (not masked). Human review required before use in claim_matrix.json.",
     "last_synced": "2026-11-24",
-    "dedup_note": "No duplicate publications (PMID/DOI/title checked). same_trial_as = separate papers from one trial. includes/included_in = synthesis pooled that study; 'confirmed' only if seen in the synthesis's inclusion list, else 'likely' (scope, reference order or counts). Records linked either way share participants: count one per outcome when scoring."
+    "dedup_note": "No duplicate publications (PMID/DOI/title checked). same_trial_as = separate papers from one trial. includes/included_in = synthesis pooled that study; 'confirmed' only if seen in the synthesis's inclusion list, else 'likely' (scope, reference order or counts). Records linked either way share participants: count one per outcome when scoring.",
+    "last_added": "2026-12-14"
   },
   "studies": [
     {
@@ -3891,6 +3892,9 @@
           "id": "st_078",
           "basis": "likely"
         }
+      ],
+      "same_trial_as": [
+        "st_101"
       ]
     },
     {
@@ -6637,6 +6641,381 @@
           "basis": "likely"
         }
       ]
+    },
+    {
+      "pmid": "43181387",
+      "doi": "10.1111/dom.71636",
+      "title": "Efficacy and Safety of Orforglipron in Japanese Participants With Obesity or Overweight: Subpopulation Analysis of the ATTAIN-1 Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181387/",
+      "first_author": "Ogawa W",
+      "journal": "Diabetes Obes Metab",
+      "year": 2026,
+      "verified": true,
+      "trial_name": "ATTAIN-1",
+      "group": "other_agents",
+      "molecule": "orforglipron",
+      "route": "oral",
+      "brands": [],
+      "design": "post_hoc",
+      "comparator": "placebo",
+      "indication_population": "Japanese adults with obesity or overweight",
+      "primary_outcome": "Percent change in body weight at week 72",
+      "key_result": "Week 72 weight change: 6 mg -8.1%, 12 mg -9.1%, 36 mg -13.3% (all p<0.001 vs placebo). >=5% loss 63.7%-78.8% vs 11.7%.",
+      "safety_notes": "Most common AEs nasopharyngitis and GI events, mostly mild or moderate.",
+      "dimensions": [
+        "weight_loss"
+      ],
+      "funder": "Eli Lilly and Company (PubMed grants list)",
+      "funder_role": "unknown (not read)",
+      "author_coi": "unknown (not read)",
+      "notes": "Prespecified exploratory Japanese subpopulation of ATTAIN-1 (n=322), no multiplicity adjustment. Borderline: subgroup analysis of a trial. Full text not opened: Europe PMC had no record (0 hits) and doi.org was blocked by the network policy; funding/COI read from PubMed record only.",
+      "score_inputs": {
+        "design": "post_hoc",
+        "funder_type": "manufacturer",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "unknown",
+        "peer_reviewed": true,
+        "preregistered": true,
+        "n": 322,
+        "duration_weeks": 72,
+        "comparator_type": "placebo",
+        "evidence_base": null,
+        "rob2": {
+          "randomization": "unknown",
+          "deviations": "unknown",
+          "missing_data": "unknown",
+          "measurement": "unknown",
+          "selective_reporting": "unknown"
+        },
+        "imprecise": false
+      },
+      "id": "st_101",
+      "n": 322,
+      "duration_weeks": 72,
+      "source_bias_score": 0.4,
+      "quality_score": 0.15,
+      "source_bias_rationale": "manufacturer-funded: 0.40.",
+      "quality_rationale": "randomized, n >= 200: 0.7; 5 risk-of-bias domains with some concerns: -0.40; post hoc analysis: -0.15.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "unknown",
+        "deviations": "unknown",
+        "missing_data": "unknown",
+        "measurement": "unknown",
+        "selective_reporting": "unknown",
+        "overall": "some"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-14",
+        "by": "weekly search",
+        "unverified": [
+          "funder_control",
+          "author_coi",
+          "rob2.randomization",
+          "rob2.deviations",
+          "rob2.missing_data",
+          "rob2.measurement",
+          "rob2.selective_reporting"
+        ]
+      },
+      "same_trial_as": [
+        "st_061"
+      ]
+    },
+    {
+      "pmid": "43163599",
+      "doi": "10.2337/doc26-0074",
+      "title": "Tirzepatide Versus Semaglutide in Heart Failure With Preserved Ejection Fraction and Type 2 Diabetes: A Target Trial Emulation Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163599/",
+      "first_author": "Ostrominski JW",
+      "journal": "Diabetes Obes Cardiometab CARE",
+      "year": 2026,
+      "verified": true,
+      "group": "independent_realworld",
+      "molecule": "tirzepatide",
+      "route": "injection",
+      "brands": [],
+      "design": "target_trial_emulation",
+      "comparator": "active: semaglutide",
+      "indication_population": "Adults with HFpEF and type 2 diabetes initiating once-weekly tirzepatide or semaglutide",
+      "primary_outcome": "Heart failure hospitalization and all-cause mortality",
+      "key_result": "HF hospitalization IR 19.7 vs 25.5 per 1,000 PY, HR 0.80 (0.66-0.96) tirzepatide vs semaglutide. All-cause mortality HR 0.99 (0.81-1.21). Median follow-up 5.1 months; n=11,780 tirzepatide, 25,387 semaglutide.",
+      "safety_notes": "",
+      "dimensions": [
+        "cardiovascular"
+      ],
+      "funder": "NIH institutes (NHLBI, NIAMS, NIDDK) per PubMed grants list",
+      "funder_role": "unknown (not read)",
+      "author_coi": "Some authors report Novo Nordisk grants, fees or trial committee roles (PubMed COI statement)",
+      "notes": "Comparator semaglutide is the second option. Short follow-up. Full text not opened: Europe PMC had no record (0 hits) and doi.org was blocked by the network policy; funding/COI read from PubMed record only.",
+      "score_inputs": {
+        "design": "target_trial_emulation",
+        "funder_type": "independent",
+        "funder_control": "unknown",
+        "employee_coauthors": false,
+        "author_coi": "manufacturer_ties",
+        "peer_reviewed": true,
+        "preregistered": null,
+        "n": 37183,
+        "duration_weeks": 22,
+        "comparator_type": "active",
+        "evidence_base": null,
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_102",
+      "n": 37183,
+      "duration_weeks": 22,
+      "source_bias_score": 0.8,
+      "quality_score": 0.55,
+      "source_bias_rationale": "independent funding, author conflicts manufacturer_ties: 0.8.",
+      "quality_rationale": "target-trial emulation: 0.55.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-14",
+        "by": "weekly search",
+        "unverified": [
+          "funder_control"
+        ]
+      }
+    },
+    {
+      "pmid": "43127806",
+      "doi": "10.1111/dom.71594",
+      "title": "GLP-1 Receptor Agonist Initiation and Fragility Fracture Risk: A Risk-Set Matched and Overlap-Weighted Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127806/",
+      "first_author": "Wiener JM",
+      "journal": "Diabetes Obes Metab",
+      "year": 2026,
+      "verified": true,
+      "group": "independent_realworld",
+      "molecule": "semaglutide",
+      "route": "injection",
+      "brands": [],
+      "design": "observational_cohort",
+      "comparator": "matched non-initiators; DPP-4 inhibitor in sensitivity analysis",
+      "indication_population": "Adults aged 50-90 initiating GLP-1 RA (tirzepatide, semaglutide, liraglutide, dulaglutide) in TriNetX",
+      "primary_outcome": "First fragility fracture within 2 years",
+      "key_result": "298,441 matched pairs. HR 0.80 (0.77-0.84) for GLP-1 RA vs noninitiators; tirzepatide HR 0.64 to dulaglutide 0.85. Four-fill landmark HR 0.91 (0.81-1.02), not significant.",
+      "safety_notes": "Authors urge caution: attenuated landmark result, residual confounding.",
+      "dimensions": [
+        "serious_ae_risk"
+      ],
+      "funder": "NCATS and NIAMS NIH (PubMed grants list)",
+      "funder_role": "unknown (not read)",
+      "author_coi": "unknown (not read)",
+      "notes": "Class-wide study; molecule-specific HRs reported (semaglutide, tirzepatide, liraglutide). Main molecule listed as semaglutide, others in notes. Borderline: fracture as the primary outcome is a harm/benefit signal. Full text not opened: Europe PMC had no record (0 hits) and doi.org was blocked by the network policy; funding/COI read from PubMed record only.",
+      "score_inputs": {
+        "design": "observational_cohort",
+        "funder_type": "independent",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "unknown",
+        "peer_reviewed": true,
+        "preregistered": null,
+        "n": 596882,
+        "duration_weeks": 104,
+        "comparator_type": "usual_care",
+        "evidence_base": null,
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_103",
+      "n": 596882,
+      "duration_weeks": 104,
+      "source_bias_score": 0.8,
+      "quality_score": 0.4,
+      "source_bias_rationale": "independent funding, author conflicts unknown: 0.8.",
+      "quality_rationale": "observational cohort: 0.4.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-14",
+        "by": "weekly search",
+        "unverified": [
+          "funder_control",
+          "author_coi"
+        ]
+      }
+    },
+    {
+      "pmid": "43168141",
+      "doi": "10.1111/dom.71604",
+      "title": "Annual Total eGFR Slope and Cardiovascular and Kidney Outcomes of Semaglutide in Adults With and Without Type 2 Diabetes: A Systematic Review and Meta-Analysis of Randomised Controlled Trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168141/",
+      "first_author": "Zhang P",
+      "journal": "Diabetes Obes Metab",
+      "year": 2026,
+      "verified": true,
+      "group": "independent_realworld",
+      "molecule": "semaglutide",
+      "route": "injection",
+      "brands": [],
+      "design": "meta_analysis",
+      "comparator": "placebo",
+      "indication_population": "Adults with T2D at high CV risk or CKD, and non-diabetic adults with overweight/obesity (SUSTAIN-6, SOUL, FLOW, SELECT and related; five pooled trials)",
+      "primary_outcome": "MACE-3 and kidney composite; annual eGFR slope",
+      "key_result": "5 trials, 37,267 participants. MACE-3 HR 0.82 (0.77-0.87), high certainty. Kidney composite HR 0.82 (0.64-1.07). eGFR slope MD 0.60 mL/min/1.73m2/yr (0.20-1.00), very low certainty.",
+      "safety_notes": "",
+      "dimensions": [
+        "cardiovascular"
+      ],
+      "funder": "unknown (not read)",
+      "funder_role": "unknown (not read)",
+      "author_coi": "unknown (not read)",
+      "notes": "Semaglutide-only synthesis of RCTs. Preregistration not stated in abstract. Full text not opened: Europe PMC had no record (0 hits) and doi.org was blocked by the network policy; funding/COI read from PubMed record only.",
+      "score_inputs": {
+        "design": "meta_analysis",
+        "funder_type": "unknown",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "unknown",
+        "peer_reviewed": true,
+        "preregistered": null,
+        "n": 37267,
+        "duration_weeks": null,
+        "comparator_type": "placebo",
+        "evidence_base": "rcts",
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_104",
+      "n": 37267,
+      "duration_weeks": null,
+      "source_bias_score": 0.6,
+      "quality_score": 0.8,
+      "source_bias_rationale": "funding not read, author conflicts unknown: 0.6.",
+      "quality_rationale": "synthesis of RCTs, n >= 10,000: 0.8.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-14",
+        "by": "weekly search",
+        "unverified": [
+          "funder_type",
+          "funder_control",
+          "author_coi"
+        ]
+      }
+    },
+    {
+      "pmid": "43168131",
+      "doi": "10.1111/dom.71618",
+      "title": "Tirzepatide Treatment Persistence, Weight Change and Cardiometabolic Risk Factor Changes Among Adults With Obesity or Overweight in the United States: Results From a 12-Month Real-World Claims Database Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168131/",
+      "first_author": "Gibble TH",
+      "journal": "Diabetes Obes Metab",
+      "year": 2026,
+      "verified": true,
+      "group": "independent_realworld",
+      "molecule": "tirzepatide",
+      "route": "injection",
+      "brands": [],
+      "design": "observational_cohort",
+      "comparator": "none",
+      "indication_population": "US adults with obesity or overweight initiating tirzepatide (claims and EHR, HIRD)",
+      "primary_outcome": "Persistence; 12-month weight change",
+      "key_result": "21,167 initiators; 51.3% (45-day gap) and 57.0% (60-day gap) persistent at 12 months. Weight change -18.8% (-19.6, -18.0) GLP-1 RA-naive (n=437) and -12.9% (-14.1, -11.7) GLP-1 RA-experienced (n=179), persistent users only.",
+      "safety_notes": "",
+      "dimensions": [
+        "weight_loss"
+      ],
+      "funder": "Eli Lilly and Company (PubMed grants list)",
+      "funder_role": "unknown (not read)",
+      "author_coi": "unknown (not read)",
+      "notes": "Borderline: descriptive single-arm cohort, weight outcomes only among persistent users with measurements (survivor selection). Author affiliations with Lilly not verified. Full text not opened: Europe PMC had no record (0 hits) and doi.org was blocked by the network policy; funding/COI read from PubMed record only.",
+      "score_inputs": {
+        "design": "observational_cohort",
+        "funder_type": "manufacturer",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "unknown",
+        "peer_reviewed": true,
+        "preregistered": null,
+        "n": 21167,
+        "duration_weeks": 52,
+        "comparator_type": "none",
+        "evidence_base": null,
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_105",
+      "n": 21167,
+      "duration_weeks": 52,
+      "source_bias_score": 0.4,
+      "quality_score": 0.4,
+      "source_bias_rationale": "manufacturer-funded: 0.40.",
+      "quality_rationale": "observational cohort: 0.4.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-14",
+        "by": "weekly search",
+        "unverified": [
+          "funder_control",
+          "author_coi"
+        ]
+      }
     }
   ]
 }
