@@ -1,0 +1,300 @@
+{
+  "last_search": "2026-12-14",
+  "seen": {
+    "43181387": {
+      "date": "2026-12-14",
+      "decision": "added",
+      "id": "st_101"
+    },
+    "43163599": {
+      "date": "2026-12-14",
+      "decision": "added",
+      "id": "st_102"
+    },
+    "43127806": {
+      "date": "2026-12-14",
+      "decision": "added",
+      "id": "st_103"
+    },
+    "43168141": {
+      "date": "2026-12-14",
+      "decision": "added",
+      "id": "st_104"
+    },
+    "43168131": {
+      "date": "2026-12-14",
+      "decision": "added",
+      "id": "st_105"
+    },
+    "43182157": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "statistical methods paper, not GLP-1 outcomes"
+    },
+    "43181990": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "special population (type 1 diabetes); main outcomes glycemic"
+    },
+    "43181768": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "special population (people with HIV)"
+    },
+    "43181434": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "outcomes are anatomic airway measures (SURMOUNT-OSA), outside the four dimensions"
+    },
+    "43179848": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "review article (narrative/scoping/other non-eligible design)"
+    },
+    "43178861": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "review article (narrative/scoping/other non-eligible design)"
+    },
+    "43175162": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "review article (narrative/scoping/other non-eligible design)"
+    },
+    "43174912": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "nutritional counseling exposure; drugs not reported separately by option in abstract"
+    },
+    "43173493": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "borderline: composite of ocular outcomes (single-organ findings), n not stated in abstract"
+    },
+    "43172671": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "surgical/perioperative population"
+    },
+    "43172092": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "review article (narrative/scoping/other non-eligible design)"
+    },
+    "43171092": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "cost-effectiveness model"
+    },
+    "43169546": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "review article (narrative/scoping/other non-eligible design)"
+    },
+    "43169382": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "review article (narrative/scoping/other non-eligible design)"
+    },
+    "43168652": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "single-health-system chart review, n=85"
+    },
+    "43168165": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "small/special structured meal-replacement population; not a main questionnaire outcome"
+    },
+    "43167737": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "budget impact model"
+    },
+    "43165701": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "review article (narrative/scoping/other non-eligible design)"
+    },
+    "43164148": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "special population (people with HIV)"
+    },
+    "43162360": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "outcome is alcohol use in people with HIV"
+    },
+    "43161142": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "burden estimate in SELECT-eligible people, not option results"
+    },
+    "43157808": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "review article (narrative/scoping/other non-eligible design)"
+    },
+    "43155366": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "special population (Ramadan fasting)"
+    },
+    "43152822": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "eating behavior outcome"
+    },
+    "43151106": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "bibliometric analysis"
+    },
+    "43150772": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "post hoc association of weight loss with outcomes within semaglutide arms (SOUL/FLOW); no option-vs-comparator result"
+    },
+    "43149456": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "body composition outcome; phentermine/topiramate comparison"
+    },
+    "43147800": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "mechanism paper"
+    },
+    "43145603": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "single-service evaluation, body composition"
+    },
+    "43145341": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "inflammation index outcome"
+    },
+    "43143442": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "nutritional deficiencies, outside the four dimensions as defined"
+    },
+    "43142447": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "nephrolithiasis, single-organ finding outside the four dimensions"
+    },
+    "43142442": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "review article (narrative/scoping/other non-eligible design)"
+    },
+    "43142389": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "surgical/trauma population"
+    },
+    "43141171": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "review article (narrative/scoping/other non-eligible design)"
+    },
+    "43140741": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "borderline: oral GLP-1 RAs pooled as a class in abstract, no per-option results shown (full text not opened); reviewer may pull back in"
+    },
+    "43140731": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "review article (narrative/scoping/other non-eligible design)"
+    },
+    "43140309": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "class-pooled HF meta-analysis (four agents, incl. albiglutide); no per-option results; HF special population"
+    },
+    "43139089": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "review article (narrative/scoping/other non-eligible design)"
+    },
+    "43138266": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "peripheral artery disease claudication network meta-analysis"
+    },
+    "43136002": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "class-pooled incretin HF meta-analysis, only 2 datasets"
+    },
+    "43135622": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "eustachian tube disorders, single-organ finding"
+    },
+    "43133103": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "review article (narrative/scoping/other non-eligible design)"
+    },
+    "43132342": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "body composition, n=60"
+    },
+    "43132340": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "semaglutide mental health outcomes, outside the four dimensions"
+    },
+    "43130621": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "type 1 diabetes automated insulin delivery, postprandial outcomes"
+    },
+    "43126253": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "borderline: T2D+CKD special population, primary outcome kidney events; MACE secondary"
+    },
+    "43123288": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "clinician survey/implementation"
+    },
+    "43122405": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "body composition outcome"
+    },
+    "43119116": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "pharmacovigilance on reproductive/breast disorders, not a serious harm signal in the dimensions"
+    },
+    "43116574": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "review article (narrative/scoping/other non-eligible design)"
+    },
+    "43114083": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "MASH network meta-analysis, liver outcomes"
+    },
+    "43109210": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "depression quality of life outcome (secondary analysis of RCT in MDD)"
+    },
+    "43109069": {
+      "date": "2026-12-14",
+      "decision": "skipped",
+      "reason": "glycemic response (HbA1c) only"
+    }
+  }
+}
