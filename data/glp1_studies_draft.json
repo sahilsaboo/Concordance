@@ -4,7 +4,8 @@
     "rubric_version": "0.1",
     "note": "LLM-drafted ratings with drug names visible (not masked). Human review required before use in claim_matrix.json.",
     "last_synced": "2026-11-24",
-    "dedup_note": "No duplicate publications (PMID/DOI/title checked). same_trial_as = separate papers from one trial. includes/included_in = synthesis pooled that study; 'confirmed' only if seen in the synthesis's inclusion list, else 'likely' (scope, reference order or counts). Records linked either way share participants: count one per outcome when scoring."
+    "dedup_note": "No duplicate publications (PMID/DOI/title checked). same_trial_as = separate papers from one trial. includes/included_in = synthesis pooled that study; 'confirmed' only if seen in the synthesis's inclusion list, else 'likely' (scope, reference order or counts). Records linked either way share participants: count one per outcome when scoring.",
+    "last_added": "2026-12-21"
   },
   "studies": [
     {
@@ -3891,6 +3892,9 @@
           "id": "st_078",
           "basis": "likely"
         }
+      ],
+      "same_trial_as": [
+        "st_106"
       ]
     },
     {
@@ -6636,6 +6640,463 @@
           "id": "st_085",
           "basis": "likely"
         }
+      ]
+    },
+    {
+      "pmid": "43197738",
+      "doi": "10.1080/14017431.2026.2780974",
+      "title": "Semaglutide improves cardiovascular outcome compared to placebo: a systematic review, meta-analysis, and meta-regression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197738/",
+      "first_author": "Ala M",
+      "journal": "Scand Cardiovasc J",
+      "year": 2026,
+      "verified": true,
+      "trial_name": null,
+      "brands": [],
+      "safety_notes": "",
+      "funder_role": "unknown",
+      "group": "independent_realworld",
+      "molecule": "semaglutide",
+      "route": "injection",
+      "comparator": "placebo",
+      "design": "meta_analysis",
+      "indication_population": "adults in semaglutide vs placebo RCTs (T2D, obesity, CV risk)",
+      "primary_outcome": "Cardiovascular events",
+      "key_result": "27 RCTs, 23,004 placebo and 27,169 semaglutide participants. CV events RR 0.83 (0.79-0.88); subcutaneous RR 0.80 (0.65-0.97); oral RR 0.86 (0.78-0.94); non-fatal MI RR 0.76 (0.68-0.85); CV death RR 0.84 (0.74-0.95); HF events RR 0.89 (0.80-0.99); non-fatal stroke RR 0.91 (0.80-1.04).",
+      "dimensions": [
+        "cardiovascular"
+      ],
+      "funder": "unknown (not read)",
+      "author_coi": "unknown (not read)",
+      "notes": "Pools subcutaneous and oral semaglutide; molecule/route set to injection as main. Full text could not be opened (Europe PMC full-text endpoint returned HTTP 500; doi.org blocked), so funding, funder role and conflicts were not read beyond the PubMed record. Source: PubMed record only.",
+      "score_inputs": {
+        "design": "meta_analysis",
+        "funder_type": "unknown",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "unknown",
+        "peer_reviewed": true,
+        "preregistered": null,
+        "n": 50173,
+        "duration_weeks": null,
+        "comparator_type": "placebo",
+        "evidence_base": "rcts",
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_101",
+      "n": 50173,
+      "duration_weeks": null,
+      "source_bias_score": 0.6,
+      "quality_score": 0.8,
+      "source_bias_rationale": "funding not read, author conflicts unknown: 0.6.",
+      "quality_rationale": "synthesis of RCTs, n >= 10,000: 0.8.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-21",
+        "by": "weekly search",
+        "unverified": [
+          "funder_type",
+          "funder_control",
+          "author_coi"
+        ]
+      }
+    },
+    {
+      "pmid": "43197458",
+      "doi": "10.1001/jamasurg.2026.5970",
+      "title": "Weight Loss After Metabolic and Bariatric Surgery vs GLP-1 RAs in Adults With Class II or III Obesity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197458/",
+      "first_author": "Neel NC",
+      "journal": "JAMA Surg",
+      "year": 2026,
+      "verified": true,
+      "trial_name": null,
+      "brands": [],
+      "safety_notes": "",
+      "funder_role": "unknown",
+      "group": "independent_realworld",
+      "molecule": "tirzepatide",
+      "route": "injection",
+      "comparator": "bariatric surgery (also compares semaglutide, liraglutide and combination GLP-1 RA groups)",
+      "design": "observational_cohort",
+      "indication_population": "adults with class II/III obesity (BMI>=35) without diabetes",
+      "primary_outcome": "Percent total body weight loss over 24 months",
+      "key_result": "2,350,768 patients (230,467 surgery; 2,120,301 GLP-1 RA incl. semaglutide 1,306,963, tirzepatide 226,838, liraglutide 154,529). 24-month %TBWL: tirzepatide 14.7%, combination 9.0%, semaglutide 7.0%, liraglutide 3.2%; gastric bypass 30.8%, sleeve 24.9%.",
+      "dimensions": [
+        "weight_loss"
+      ],
+      "funder": "unknown (not read)",
+      "author_coi": "unknown (not read)",
+      "notes": "Epic Cosmos EHR data. Comparator is surgery, recorded as usual_care. Semaglutide and liraglutide also reported separately. Full text could not be opened (Europe PMC full-text endpoint returned HTTP 500; doi.org blocked), so funding, funder role and conflicts were not read beyond the PubMed record. Source: PubMed record only.",
+      "score_inputs": {
+        "design": "observational_cohort",
+        "funder_type": "unknown",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "unknown",
+        "peer_reviewed": true,
+        "preregistered": null,
+        "n": 2350768,
+        "duration_weeks": 104,
+        "comparator_type": "usual_care",
+        "evidence_base": null,
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_102",
+      "n": 2350768,
+      "duration_weeks": 104,
+      "source_bias_score": 0.6,
+      "quality_score": 0.4,
+      "source_bias_rationale": "funding not read, author conflicts unknown: 0.6.",
+      "quality_rationale": "observational cohort: 0.4.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-21",
+        "by": "weekly search",
+        "unverified": [
+          "funder_type",
+          "funder_control",
+          "author_coi"
+        ]
+      }
+    },
+    {
+      "pmid": "43195834",
+      "doi": "10.15537/1658-3175.8877",
+      "title": "The Efficacy and Safety of Tirzepatide for Weight Management in Patients with Overweight or Obesity without Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195834/",
+      "first_author": "Baali FH",
+      "journal": "Saudi Med J",
+      "year": 2026,
+      "verified": true,
+      "trial_name": null,
+      "brands": [],
+      "safety_notes": "Discontinuation due to adverse events 21.2%; nausea 28%.",
+      "funder_role": "unknown",
+      "group": "independent_realworld",
+      "molecule": "tirzepatide",
+      "route": "injection",
+      "comparator": "placebo and semaglutide",
+      "design": "meta_analysis",
+      "indication_population": "adults with overweight or obesity without diabetes",
+      "primary_outcome": "Weight change",
+      "key_result": "15 studies (7 RCTs, 8 retrospective cohorts), 38,446 participants. Weight MD vs semaglutide -3.38 kg (-5.19 to -1.58); vs placebo -17.67 kg (-21.15 to -14.19). >=10% loss RR 1.21 (1.08-1.37) vs semaglutide, 4.52 (2.09-9.76) vs placebo. Nausea 28%; discontinuation for AEs 21.2%.",
+      "dimensions": [
+        "weight_loss",
+        "gi_tolerability",
+        "serious_ae_risk"
+      ],
+      "funder": "unknown (not read; PubMed lists no grants)",
+      "author_coi": "none (PubMed statement: \"There is no conflict of interest.\")",
+      "notes": "Mixed RCT and cohort pooling. PMC full text exists (PMC13872384) but the Europe PMC full-text endpoint returned HTTP 500, so the funding section was not read. Source: PubMed record.",
+      "score_inputs": {
+        "design": "meta_analysis",
+        "funder_type": "unknown",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "none",
+        "peer_reviewed": true,
+        "preregistered": null,
+        "n": 38446,
+        "duration_weeks": null,
+        "comparator_type": "placebo",
+        "evidence_base": "mixed",
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_103",
+      "n": 38446,
+      "duration_weeks": null,
+      "source_bias_score": 0.8,
+      "quality_score": 0.6,
+      "source_bias_rationale": "funding not read, author conflicts none: 0.8.",
+      "quality_rationale": "synthesis of mixed evidence: 0.6.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-21",
+        "by": "weekly search",
+        "unverified": [
+          "funder_type",
+          "funder_control"
+        ]
+      }
+    },
+    {
+      "pmid": "43168141",
+      "doi": "10.1111/dom.71604",
+      "title": "Annual Total eGFR Slope and Cardiovascular and Kidney Outcomes of Semaglutide in Adults With and Without Type 2 Diabetes: A Systematic Review and Meta-Analysis of Randomised Controlled Trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168141/",
+      "first_author": "Zhang P",
+      "journal": "Diabetes Obes Metab",
+      "year": 2026,
+      "verified": true,
+      "trial_name": null,
+      "brands": [],
+      "safety_notes": "Discontinuation more frequent with semaglutide.",
+      "funder_role": "unknown",
+      "group": "independent_realworld",
+      "molecule": "semaglutide",
+      "route": "injection",
+      "comparator": "placebo",
+      "design": "meta_analysis",
+      "indication_population": "adults with T2D at high CV risk or CKD, and adults with overweight/obesity without diabetes",
+      "primary_outcome": "MACE-3 and kidney composite; annual eGFR slope",
+      "key_result": "5 trials, 37,267 participants. MACE-3 HR 0.82 (0.77-0.87); kidney composite HR 0.82 (0.64-1.07); HF HR 0.83 (0.70-0.99); all-cause death HR 0.85 (0.73-0.99); CV death HR 0.85 (0.70-1.03); serious AEs RR 0.92 (0.87-0.98); discontinuation more frequent.",
+      "dimensions": [
+        "cardiovascular",
+        "serious_ae_risk"
+      ],
+      "funder": "unknown (not read)",
+      "author_coi": "unknown (not read)",
+      "notes": "Registered PROSPERO CRD420261496524. Mixes oral and subcutaneous trial data; semaglutide set to injection as main. Full text could not be opened (Europe PMC full-text endpoint returned HTTP 500; doi.org blocked), so funding, funder role and conflicts were not read beyond the PubMed record. Source: PubMed record only.",
+      "score_inputs": {
+        "design": "meta_analysis",
+        "funder_type": "unknown",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "unknown",
+        "peer_reviewed": true,
+        "preregistered": true,
+        "n": 37267,
+        "duration_weeks": null,
+        "comparator_type": "placebo",
+        "evidence_base": "rcts",
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_104",
+      "n": 37267,
+      "duration_weeks": null,
+      "source_bias_score": 0.6,
+      "quality_score": 0.8,
+      "source_bias_rationale": "funding not read, author conflicts unknown: 0.6.",
+      "quality_rationale": "synthesis of RCTs, n >= 10,000: 0.8.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-21",
+        "by": "weekly search",
+        "unverified": [
+          "funder_type",
+          "funder_control",
+          "author_coi"
+        ]
+      }
+    },
+    {
+      "pmid": "43163599",
+      "doi": "10.2337/doc26-0074",
+      "title": "Tirzepatide Versus Semaglutide in Heart Failure With Preserved Ejection Fraction and Type 2 Diabetes: A Target Trial Emulation Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163599/",
+      "first_author": "Ostrominski JW",
+      "journal": "Diabetes Obes Cardiometab CARE",
+      "year": 2026,
+      "verified": true,
+      "trial_name": null,
+      "brands": [],
+      "safety_notes": "",
+      "funder_role": "unknown",
+      "group": "independent_realworld",
+      "molecule": "tirzepatide",
+      "route": "injection",
+      "comparator": "active: semaglutide",
+      "design": "target_trial_emulation",
+      "indication_population": "adults with HFpEF and type 2 diabetes",
+      "primary_outcome": "HF hospitalization and all-cause mortality",
+      "key_result": "37,183 patients (tirzepatide 11,780; semaglutide 25,387), median follow-up 5.1 months. HF hospitalization IR 19.7 vs 25.5 per 1,000 PY, HR 0.80 (0.66-0.96); all-cause mortality IR 20.5 vs 19.5, HR 0.99 (0.81-1.21).",
+      "dimensions": [
+        "cardiovascular"
+      ],
+      "funder": "NHLBI, NIAMS, NIDDK (NIH) grants per PubMed",
+      "author_coi": "Several authors report Novo Nordisk ties (grants as site coinvestigator, endpoint adjudication fees, DMC service on SOUL and FLOW); others report Bayer, Boehringer Ingelheim, AstraZeneca and other industry ties",
+      "notes": "PMC full text exists (PMC13849169) but the Europe PMC full-text endpoint returned HTTP 500; funder role not read. Funding and COI from PubMed record grants list and COI statement. Short follow-up (median 5.1 months). Claims databases.",
+      "score_inputs": {
+        "design": "target_trial_emulation",
+        "funder_type": "independent",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "manufacturer_ties",
+        "peer_reviewed": true,
+        "preregistered": null,
+        "n": 37183,
+        "duration_weeks": 22,
+        "comparator_type": "active",
+        "evidence_base": null,
+        "rob2": null,
+        "imprecise": false
+      },
+      "id": "st_105",
+      "n": 37183,
+      "duration_weeks": 22,
+      "source_bias_score": 0.8,
+      "quality_score": 0.55,
+      "source_bias_rationale": "independent funding, author conflicts manufacturer_ties: 0.8.",
+      "quality_rationale": "target-trial emulation: 0.55.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "na",
+        "deviations": "na",
+        "missing_data": "na",
+        "measurement": "na",
+        "selective_reporting": "na",
+        "overall": "na"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-21",
+        "by": "weekly search",
+        "unverified": [
+          "funder_control"
+        ]
+      }
+    },
+    {
+      "pmid": "43181387",
+      "doi": "10.1111/dom.71636",
+      "title": "Efficacy and Safety of Orforglipron in Japanese Participants With Obesity or Overweight: Subpopulation Analysis of the ATTAIN-1 Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181387/",
+      "first_author": "Ogawa W",
+      "journal": "Diabetes Obes Metab",
+      "year": 2026,
+      "verified": true,
+      "trial_name": "ATTAIN-1",
+      "brands": [],
+      "safety_notes": "Most common AEs nasopharyngitis and GI events, mostly mild to moderate.",
+      "funder_role": "unknown",
+      "group": "other_agents",
+      "molecule": "orforglipron",
+      "route": "oral",
+      "comparator": "placebo",
+      "design": "post_hoc",
+      "indication_population": "Japanese adults with obesity or overweight",
+      "primary_outcome": "Percent change in body weight at week 72",
+      "key_result": "322 Japanese participants (orforglipron 6 mg n=75, 12 mg n=74, 36 mg n=77; placebo n=96). Week 72 weight change -8.1%, -9.1%, -13.3% (all p<0.001 vs placebo). >=10% loss: 30.5-62.4% vs 4.6%.",
+      "dimensions": [
+        "weight_loss"
+      ],
+      "funder": "Eli Lilly and Company (PubMed grants)",
+      "author_coi": "unknown (not read)",
+      "notes": "Prespecified exploratory subpopulation analysis of ATTAIN-1 (NCT05869903), recorded as post_hoc. Borderline scope: subgroup of a larger trial, so the parent trial may share participants. RoB 2 domains left unknown because only the abstract was read. Full text could not be opened (Europe PMC full-text endpoint returned HTTP 500; doi.org blocked), so funding, funder role and conflicts were not read beyond the PubMed record.",
+      "score_inputs": {
+        "design": "post_hoc",
+        "funder_type": "manufacturer",
+        "funder_control": "unknown",
+        "employee_coauthors": null,
+        "author_coi": "unknown",
+        "peer_reviewed": true,
+        "preregistered": true,
+        "n": 322,
+        "duration_weeks": 72,
+        "comparator_type": "placebo",
+        "evidence_base": null,
+        "rob2": {
+          "randomization": "unknown",
+          "deviations": "unknown",
+          "missing_data": "unknown",
+          "measurement": "unknown",
+          "selective_reporting": "unknown"
+        },
+        "imprecise": false
+      },
+      "id": "st_106",
+      "n": 322,
+      "duration_weeks": 72,
+      "source_bias_score": 0.4,
+      "quality_score": 0.15,
+      "source_bias_rationale": "manufacturer-funded: 0.40.",
+      "quality_rationale": "randomized, n >= 200: 0.7; 5 risk-of-bias domains with some concerns: -0.40; post hoc analysis: -0.15.",
+      "scorer_version": "rules-0.1",
+      "rater": "rules",
+      "rob2": {
+        "randomization": "unknown",
+        "deviations": "unknown",
+        "missing_data": "unknown",
+        "measurement": "unknown",
+        "selective_reporting": "unknown",
+        "overall": "some"
+      },
+      "review": {
+        "status": "pending",
+        "notes": null,
+        "reviewer": null
+      },
+      "found": {
+        "date": "2026-12-21",
+        "by": "weekly search",
+        "unverified": [
+          "funder_control",
+          "author_coi",
+          "rob2.randomization",
+          "rob2.deviations",
+          "rob2.missing_data",
+          "rob2.measurement",
+          "rob2.selective_reporting"
+        ]
+      },
+      "same_trial_as": [
+        "st_061"
       ]
     }
   ]

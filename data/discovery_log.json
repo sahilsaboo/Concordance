@@ -1,0 +1,320 @@
+{
+  "last_search": "2026-12-21",
+  "seen": {
+    "43197738": {
+      "date": "2026-12-21",
+      "decision": "added",
+      "id": "st_101"
+    },
+    "43197458": {
+      "date": "2026-12-21",
+      "decision": "added",
+      "id": "st_102"
+    },
+    "43195834": {
+      "date": "2026-12-21",
+      "decision": "added",
+      "id": "st_103"
+    },
+    "43168141": {
+      "date": "2026-12-21",
+      "decision": "added",
+      "id": "st_104"
+    },
+    "43163599": {
+      "date": "2026-12-21",
+      "decision": "added",
+      "id": "st_105"
+    },
+    "43181387": {
+      "date": "2026-12-21",
+      "decision": "added",
+      "id": "st_106"
+    },
+    "43219565": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "outside four dimensions (glaucoma)"
+    },
+    "43217435": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "not an option-level result (care disparities)"
+    },
+    "43214483": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "discontinuation factors, no dimension"
+    },
+    "43213732": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "not an option drug analysis"
+    },
+    "43213724": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "narrative synthesis, MASLD, GLP-1RA class vs SGLT2i"
+    },
+    "43213718": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "preconception exposure, reproductive outcomes"
+    },
+    "43213322": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "review, vascular perfusion outcomes"
+    },
+    "43213025": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "conference abstract supplement"
+    },
+    "43212911": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "conference abstract supplement"
+    },
+    "43212896": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "conference abstract supplement"
+    },
+    "43211247": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "special population (acute CV event), class-wide"
+    },
+    "43210697": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "narrative review"
+    },
+    "43208344": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "body composition outcome only"
+    },
+    "43207873": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "case report and review, skin finding"
+    },
+    "43204813": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "review"
+    },
+    "43202560": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "outcome outside dimensions (MASLD)"
+    },
+    "43201893": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "review"
+    },
+    "43200089": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "special population (switchers), HbA1c primary, small RCT base"
+    },
+    "43200024": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "antipsychotic-induced metabolic disturbances, special population"
+    },
+    "43198885": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "under 1,000 exposed (678), post-HFpEF-hospitalization population"
+    },
+    "43198306": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "pulmonary hypertension, special population"
+    },
+    "43195467": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "review"
+    },
+    "43194846": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "review (mental health)"
+    },
+    "43193820": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "special population (dialysis), class-wide"
+    },
+    "43191494": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "outcome outside dimensions (sleep apnea)"
+    },
+    "43190782": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "borderline: adolescent MA with only two pooled trials, size not confirmable from abstract"
+    },
+    "43182157": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "statistical methods paper"
+    },
+    "43181990": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "special population (type 1 diabetes)"
+    },
+    "43181768": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "special population (HIV)"
+    },
+    "43181434": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "anatomic measures, outside dimensions"
+    },
+    "43179848": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "scoping review"
+    },
+    "43178861": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "review (lipodystrophy)"
+    },
+    "43175162": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "review"
+    },
+    "43174912": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "counseling study, not an option comparison"
+    },
+    "43173493": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "ocular outcomes only (outside dimensions)"
+    },
+    "43172671": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "surgical patients"
+    },
+    "43172092": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "review in older adults, class-wide"
+    },
+    "43171092": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "cost-effectiveness model"
+    },
+    "43169546": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "narrative review"
+    },
+    "43169382": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "menopausal hormone therapy review"
+    },
+    "43168652": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "switching service evaluation, single-clinic"
+    },
+    "43168165": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "meal replacement intervention, small"
+    },
+    "43168131": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "descriptive single-arm real-world utilization, manufacturer funded, n not confirmable"
+    },
+    "43167737": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "budget impact model"
+    },
+    "43165701": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "review (COPD)"
+    },
+    "43164148": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "special population (HIV)"
+    },
+    "43162360": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "alcohol use, special population (HIV)"
+    },
+    "43161142": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "CV event burden, not an option result"
+    },
+    "43157808": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "review"
+    },
+    "43155366": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "special population (Ramadan)"
+    },
+    "43152822": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "eating behavior outcome"
+    },
+    "43151106": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "bibliometric analysis"
+    },
+    "43150772": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "post hoc weight-loss association within semaglutide arms, not an option effect"
+    },
+    "43149456": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "body composition outcome"
+    },
+    "43147800": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "mechanism paper"
+    },
+    "43145603": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "single-service evaluation, body composition"
+    },
+    "43145341": {
+      "date": "2026-12-21",
+      "decision": "skipped",
+      "reason": "inflammation index, outside dimensions"
+    }
+  }
+}
